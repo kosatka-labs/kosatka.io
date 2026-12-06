@@ -2,8 +2,275 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<title>kosatka.io</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Косатка» — продукты и инструменты для интернет-магазинов на Яндекс КИТ</title>
+<meta name="description" content="Агентство «Косатка», партнёр Яндекс КИТ: шаблоны «Форма» и «Аура», ИИ-ассистент для магазина и полный цикл работ — стратегия, создание магазина, ведение и маркетинг.">
+<link rel="canonical" href="https://kosatka.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="«Косатка»">
+<meta property="og:title" content="Продукты и инструменты для интернет-магазинов на Яндекс КИТ">
+<meta property="og:description" content="Шаблоны «Форма» и «Аура», ИИ-ассистент для магазина и полный цикл работ: стратегия, создание магазина, ведение и маркетинг.">
+<meta property="og:url" content="https://kosatka.io/">
+<meta name="theme-color" content="#e2e2df">
+<link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="logo/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Akt:wght@900&family=Onest:wght@500;600&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+<!-- Блоки ниже первого экрана проявляются при прокрутке. Класс js прячет их заранее; без скрипта всё видно сразу. -->
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114910040', 'ym');
+
+    ym(114910040, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114910040" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<a class="skip-link" href="#main">К содержанию</a>
+
+<header class="site-header" data-header>
+  <div class="site-header__bar">
+    <a class="brand" href="/" aria-label="«Косатка» — на главную">
+      <img src="logo/kosatka.svg" alt="" width="41" height="30">
+      <span>Косатка</span>
+    </a>
+    <span class="divider-v" aria-hidden="true"></span>
+    <nav class="nav" aria-label="Разделы страницы">
+      <a href="#templates">Шаблоны</a>
+      <a href="#assistant">Ассистент</a>
+      <a href="#services">Услуги</a>
+      <a href="https://docs.kosatka.io/" target="_blank" rel="noopener">Документация</a>
+    </nav>
+    <div class="site-header__right">
+      <!-- Адресов Telegram и Max пока нет: значки стоят без ссылок. -->
+      <span class="icon-link" role="img" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+      </span>
+      <span class="icon-link" role="img" aria-label="Max">
+        <svg viewBox="0 0 100 100" width="22" height="22" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M50.76 0c27.53 0 49.12 22.34 49.12 49.89S77.61 99.23 51.02 99.23c-9.43 0-14.01-1.33-21.37-6.54-.5-.36-1.2-.26-1.63.19-5.66 6.04-20.17 10.28-20.83 2.03C7.19 80.53 0 71.18 0 49.61 0 21.3 23.22 0 50.76 0m.77 24.55c-13.07-.68-23.26 8.39-25.51 22.58-1.86 11.75 1.44 26.07 4.26 26.8 1.2.3 4.08-1.9 6.18-3.88.4-.37.99-.44 1.45-.15 3.27 2 6.97 3.5 11.05 3.71 13.42.7 25.3-9.8 26-23.21.71-13.42-10.01-25.14-23.43-25.85"/></svg>
+      </span>
+      <a class="icon-link" href="https://github.com/kosatka-labs" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      </a>
+      <span class="divider-v" aria-hidden="true"></span>
+      <a class="btn btn--primary btn--sm" href="#contact">Обсудить магазин</a>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+      <span class="visually-hidden">Меню</span>
+      <span class="menu-toggle__bars" aria-hidden="true"></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Разделы страницы" hidden data-menu>
+    <a href="#templates">Шаблоны</a>
+    <a href="#assistant">Ассистент</a>
+    <a href="#services">Услуги</a>
+    <a href="https://docs.kosatka.io/" target="_blank" rel="noopener">Документация</a>
+    <a class="btn btn--primary" href="#contact">Обсудить магазин</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__title">
+      <h1 class="display" id="hero-title" aria-label="Продукты и инструменты для интернет-магазинов">
+        <span class="line" style="--i:0">Продукты</span>
+        <span class="line" style="--i:1">и&nbsp;инструменты</span>
+        <span class="line" style="--i:2">для&nbsp;интернет-</span>
+        <span class="line" style="--i:3">магазинов</span>
+      </h1>
+    </div>
+    <div class="hero__aside">
+      <p class="hero__lead">«Косатка» — партнёр Яндекс&nbsp;КИТ. Берёт на&nbsp;себя полный цикл: стратегию, создание магазина, ведение и&nbsp;маркетинг. Свои продукты&nbsp;— два шаблона и&nbsp;<span class="nowrap">ИИ-ассистент</span> для&nbsp;магазина.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#contact">Обсудить магазин</a>
+        <a class="btn btn--ghost" href="https://aura.themes.kosatka.agency/" target="_blank" rel="noopener">Открыть демо-магазин</a>
+      </div>
+    </div>
+    <div class="hero__art" data-halftone aria-hidden="true">
+      <canvas></canvas>
+    </div>
+  </section>
+
+  <section class="facts" aria-labelledby="facts-title">
+    <h2 class="display section-title" id="facts-title" data-reveal="lines">Для магазина на&nbsp;Яндекс&nbsp;КИТ</h2>
+    <div class="section-action" data-reveal="rise">
+      <a class="btn btn--ghost btn--sm" href="https://docs.kosatka.io/" target="_blank" rel="noopener">Читать документацию</a>
+    </div>
+    <ul class="facts__grid" role="list" data-reveal="pop">
+      <li class="fact">
+        <span class="fact__label">Шаблоны</span>
+        <span class="fact__value display">2</span>
+      </li>
+      <li class="fact">
+        <span class="fact__label">Секции в&nbsp;шаблонах</span>
+        <span class="fact__value display">79</span>
+      </li>
+      <li class="fact">
+        <span class="fact__label">Сценарии ассистента</span>
+        <span class="fact__value display">4</span>
+      </li>
+      <li class="fact fact--status">
+        <span class="fact__label">Статус</span>
+        <span class="fact__value display">Партнёр Яндекс&nbsp;КИТ</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="products" id="templates" aria-labelledby="products-title">
+    <h2 class="display products__title" id="products-title" data-reveal="lines">Шаблоны <span>и&nbsp;ассистент</span></h2>
+
+    <article class="product">
+      <div class="card product__text" data-reveal="pop">
+        <span class="glyph"><svg viewBox="0 0 50 50" width="44" height="44" fill="#f7f6f2" aria-hidden="true"><circle cx="5" cy="5" r="3.1"/><circle cx="5" cy="15" r="3.1"/><circle cx="5" cy="25" r="3.1"/><circle cx="5" cy="35" r="3.1"/><circle cx="5" cy="45" r="3.1"/><circle cx="15" cy="5" r="3.1"/><circle cx="15" cy="45" r="3.1"/><circle cx="25" cy="5" r="3.1"/><circle cx="25" cy="45" r="3.1"/><circle cx="35" cy="5" r="3.1"/><circle cx="35" cy="45" r="3.1"/><circle cx="45" cy="5" r="3.1"/><circle cx="45" cy="15" r="3.1"/><circle cx="45" cy="25" r="3.1"/><circle cx="45" cy="35" r="3.1"/><circle cx="45" cy="45" r="3.1"/><circle cx="25" cy="25" r="3.1"/></svg></span>
+        <h3 class="display">Шаблон «Форма»</h3>
+        <p>32&nbsp;секции для&nbsp;9&nbsp;задач продаж. Среди секций&nbsp;— «Лестница скидок», «Каталог брендов» и&nbsp;«Карусель отзывов».</p>
+        <div class="product__actions">
+          <a class="btn btn--ghost btn--sm" href="https://forma.themes.kosatka.agency/" target="_blank" rel="noopener">Демо-магазин <span class="btn__arrow" aria-hidden="true"></span></a>
+          <a class="btn btn--ghost btn--sm" href="https://docs.kosatka.io/forma/" target="_blank" rel="noopener">Документация</a>
+        </div>
+      </div>
+      <a class="product__visual product__visual--violet" data-reveal="pop" style="--d:0.15s" href="https://forma.themes.kosatka.agency/" target="_blank" rel="noopener" aria-label="Открыть демо-магазин шаблона «Форма»">
+        <span class="tag">Демо-магазин</span>
+        <span class="window">
+          <span class="window__bar" aria-hidden="true"><i></i><i></i><i></i></span>
+          <img src="assets/img/demo-forma.webp" width="1600" height="778" loading="lazy" alt="Главная страница демо-магазина шаблона «Форма» на компьютере">
+        </span>
+      </a>
+    </article>
+
+    <article class="product product--flip">
+      <div class="card product__text" data-reveal="pop">
+        <span class="glyph"><svg viewBox="0 0 50 50" width="44" height="44" fill="#f7f6f2" aria-hidden="true"><circle cx="15" cy="5" r="3.1"/><circle cx="25" cy="5" r="3.1"/><circle cx="35" cy="5" r="3.1"/><circle cx="5" cy="15" r="3.1"/><circle cx="45" cy="15" r="3.1"/><circle cx="5" cy="25" r="3.1"/><circle cx="45" cy="25" r="3.1"/><circle cx="5" cy="35" r="3.1"/><circle cx="45" cy="35" r="3.1"/><circle cx="15" cy="45" r="3.1"/><circle cx="25" cy="45" r="3.1"/><circle cx="35" cy="45" r="3.1"/><circle cx="25" cy="25" r="4.2"/></svg></span>
+        <h3 class="display">Шаблон «Аура»</h3>
+        <p>47&nbsp;секций для&nbsp;13&nbsp;задач продаж. Среди секций&nbsp;— «Конструктор наборов», «До&nbsp;и&nbsp;после» и&nbsp;«Видео-витрина».</p>
+        <div class="product__actions">
+          <a class="btn btn--ghost btn--sm" href="https://aura.themes.kosatka.agency/" target="_blank" rel="noopener">Демо-магазин <span class="btn__arrow" aria-hidden="true"></span></a>
+          <a class="btn btn--ghost btn--sm" href="https://docs.kosatka.io/aura/" target="_blank" rel="noopener">Документация</a>
+        </div>
+      </div>
+      <a class="product__visual product__visual--ember" data-reveal="pop" style="--d:0.15s" href="https://aura.themes.kosatka.agency/" target="_blank" rel="noopener" aria-label="Открыть демо-магазин шаблона «Аура»">
+        <span class="tag">Демо-магазин</span>
+        <span class="window">
+          <span class="window__bar" aria-hidden="true"><i></i><i></i><i></i></span>
+          <img src="assets/img/demo-aura.webp" width="1600" height="778" loading="lazy" alt="Главная страница демо-магазина шаблона «Аура» на компьютере">
+        </span>
+      </a>
+    </article>
+
+    <article class="product" id="assistant">
+      <div class="card product__text" data-reveal="pop">
+        <span class="glyph"><svg viewBox="0 0 50 50" width="44" height="44" fill="#f7f6f2" aria-hidden="true"><circle cx="25" cy="5" r="3.1"/><circle cx="25" cy="15" r="3.1"/><circle cx="25" cy="25" r="4.2"/><circle cx="25" cy="35" r="3.1"/><circle cx="25" cy="45" r="3.1"/><circle cx="5" cy="25" r="3.1"/><circle cx="15" cy="25" r="3.1"/><circle cx="35" cy="25" r="3.1"/><circle cx="45" cy="25" r="3.1"/><circle cx="15" cy="15" r="1.8"/><circle cx="35" cy="15" r="1.8"/><circle cx="15" cy="35" r="1.8"/><circle cx="35" cy="35" r="1.8"/></svg></span>
+        <h3 class="display">ИИ-ассистент для Яндекс&nbsp;КИТ</h3>
+        <p>Работает в&nbsp;Claude, Cursor, Codex и&nbsp;других приложениях. Проверяет заказы, каталог и&nbsp;акции, а&nbsp;цены и&nbsp;остатки меняет только по&nbsp;точной команде. Код открыт.</p>
+        <div class="product__actions">
+          <a class="btn btn--ghost btn--sm" href="https://github.com/ztemerbekov/a1-yandex-kit-skills" target="_blank" rel="noopener">Открыть на&nbsp;GitHub <span class="btn__arrow" aria-hidden="true"></span></a>
+          <a class="btn btn--ghost btn--sm" href="https://t.me/a1_yandex_kit_skills" target="_blank" rel="noopener">Telegram-канал</a>
+        </div>
+      </div>
+      <div class="product__visual product__visual--obsidian" data-reveal="pop" style="--d:0.15s">
+        <span class="tag">Пример из&nbsp;описания на&nbsp;GitHub</span>
+        <ol class="chat" role="list">
+          <li class="chat__msg chat__msg--owner"><span class="chat__who">Владелец магазина</span>Что сейчас требует внимания в&nbsp;магазине?</li>
+          <li class="chat__msg chat__msg--assistant"><span class="chat__who">Ассистент</span>Проверил доступные заказы, каталог, промо и&nbsp;вебхуки. Показал найденные риски и&nbsp;отдельно отметил участки, которые не&nbsp;удалось проверить полностью.</li>
+          <li class="chat__msg chat__msg--owner"><span class="chat__who">Владелец магазина</span>Подними цены всех товаров на&nbsp;20%.</li>
+          <li class="chat__msg chat__msg--assistant"><span class="chat__who">Ассистент</span>Цены всех 12&nbsp;товаров повышены с&nbsp;999&nbsp;₽ до&nbsp;1&nbsp;199&nbsp;₽. Базовые и&nbsp;итоговые цены обновлены и&nbsp;проверены.</li>
+        </ol>
+      </div>
+    </article>
+  </section>
+
+  <section class="cycle" id="services" aria-labelledby="cycle-title">
+    <h2 class="display section-title" id="cycle-title" data-reveal="lines">Полный цикл: от&nbsp;стратегии до&nbsp;маркетинга</h2>
+    <div class="cycle__grid" data-tabs>
+      <div class="cycle__tabs" role="tablist" aria-label="Части полного цикла" data-reveal="pop">
+        <button class="cycle__tab" type="button" role="tab" id="tab-strategy" aria-controls="panel-strategy" aria-selected="true">
+          <span class="cycle__num display" aria-hidden="true">01</span>
+          <span class="cycle__name display">Стратегия</span>
+        </button>
+        <button class="cycle__tab" type="button" role="tab" id="tab-store" aria-controls="panel-store" aria-selected="false" tabindex="-1">
+          <span class="cycle__num display" aria-hidden="true">02</span>
+          <span class="cycle__name display">Магазин</span>
+        </button>
+        <button class="cycle__tab" type="button" role="tab" id="tab-ops" aria-controls="panel-ops" aria-selected="false" tabindex="-1">
+          <span class="cycle__num display" aria-hidden="true">03</span>
+          <span class="cycle__name display">Ведение</span>
+        </button>
+        <button class="cycle__tab" type="button" role="tab" id="tab-marketing" aria-controls="panel-marketing" aria-selected="false" tabindex="-1">
+          <span class="cycle__num display" aria-hidden="true">04</span>
+          <span class="cycle__name display">Маркетинг</span>
+        </button>
+      </div>
+      <div class="cycle__panels" data-reveal="pop" style="--d:0.15s">
+        <div class="cycle__panel" role="tabpanel" id="panel-strategy" aria-labelledby="tab-strategy" tabindex="0">
+          <p>«Косатка» готовит маркетинговую стратегию и&nbsp;стратегию вывода на&nbsp;рынок. С&nbsp;них начинается работа над&nbsp;магазином.</p>
+          <span class="cycle__step">1 из&nbsp;4</span>
+        </div>
+        <div class="cycle__panel" role="tabpanel" id="panel-store" aria-labelledby="tab-store" tabindex="0" hidden>
+          <p>«Косатка» собирает магазин на&nbsp;Яндекс&nbsp;КИТ на&nbsp;шаблоне «Форма» или&nbsp;«Аура»: ставит шаблон, настраивает и&nbsp;обновляет.</p>
+          <span class="cycle__step">2 из&nbsp;4</span>
+        </div>
+        <div class="cycle__panel" role="tabpanel" id="panel-ops" aria-labelledby="tab-ops" tabindex="0" hidden>
+          <p>После запуска «Косатка» ведёт магазин полностью.</p>
+          <span class="cycle__step">3 из&nbsp;4</span>
+        </div>
+        <div class="cycle__panel" role="tabpanel" id="panel-marketing" aria-labelledby="tab-marketing" tabindex="0" hidden>
+          <p>«Косатка» берёт на&nbsp;себя и&nbsp;маркетинг магазина.</p>
+          <span class="cycle__step">4 из&nbsp;4</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="site-footer__cta" data-reveal="pop">
+    <span class="brand brand--light">
+      <img src="logo/kosatka.svg" alt="" width="55" height="40">
+      <span>Косатка</span>
+    </span>
+    <h2 class="display">Магазин на&nbsp;Яндекс&nbsp;КИТ: от&nbsp;стратегии до&nbsp;маркетинга</h2>
+    <!-- Адрес для связи не задан: кнопка ведёт на этот же блок. -->
+    <a class="btn btn--primary" href="#contact">Обсудить магазин</a>
+  </div>
+  <div class="site-footer__side">
+    <div class="site-footer__social">
+      <!-- Адресов Telegram и Max пока нет: значки стоят без ссылок. -->
+      <span class="social" role="img" aria-label="Telegram" data-reveal="pop">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+      </span>
+      <span class="social" role="img" aria-label="Max" data-reveal="pop" style="--d:0.05s">
+        <svg viewBox="0 0 100 100" width="24" height="24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M50.76 0c27.53 0 49.12 22.34 49.12 49.89S77.61 99.23 51.02 99.23c-9.43 0-14.01-1.33-21.37-6.54-.5-.36-1.2-.26-1.63.19-5.66 6.04-20.17 10.28-20.83 2.03C7.19 80.53 0 71.18 0 49.61 0 21.3 23.22 0 50.76 0m.77 24.55c-13.07-.68-23.26 8.39-25.51 22.58-1.86 11.75 1.44 26.07 4.26 26.8 1.2.3 4.08-1.9 6.18-3.88.4-.37.99-.44 1.45-.15 3.27 2 6.97 3.5 11.05 3.71 13.42.7 25.3-9.8 26-23.21.71-13.42-10.01-25.14-23.43-25.85"/></svg>
+      </span>
+      <a class="social" href="https://github.com/kosatka-labs" target="_blank" rel="noopener" aria-label="GitHub" data-reveal="pop" style="--d:0.1s">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      </a>
+    </div>
+    <div class="card site-footer__links" data-reveal="pop" style="--d:0.15s">
+      <nav aria-label="Ссылки">
+        <a href="https://docs.kosatka.io/forma/" target="_blank" rel="noopener">Шаблон «Форма»</a>
+        <a href="https://docs.kosatka.io/aura/" target="_blank" rel="noopener">Шаблон «Аура»</a>
+        <a href="https://github.com/ztemerbekov/a1-yandex-kit-skills" target="_blank" rel="noopener">ИИ-ассистент</a>
+        <a href="https://docs.kosatka.io/" target="_blank" rel="noopener">Документация</a>
+      </nav>
+      <p class="site-footer__copy">© «Косатка», 2026</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/halftone.js" defer></script>
+<script src="assets/js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
