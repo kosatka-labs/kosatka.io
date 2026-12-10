@@ -200,11 +200,14 @@ button {
   background: var(--limestone);
 }
 
+/* Вертикальный разделитель: круглые точки толщиной 1,5 px через ровные 4 px. Пунктирная рамка браузера
+   здесь не годится: чтобы ряд уместился по высоте, браузер растягивает крайние точки. Цвет точек — --obsidian. */
 .divider-v {
   flex: none;
-  width: 0;
-  height: 24px;
-  border-left: var(--dotted);
+  width: 4px;
+  height: 36px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 36'%3E%3Cpath d='M1.828 2V34' fill='none' stroke='%23070607' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='0.05 4'/%3E%3C/svg%3E")
+    0 0 / 100% 100% no-repeat;
 }
 
 /* Шапка */
