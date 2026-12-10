@@ -270,6 +270,11 @@
 
   const lerp = (a, b, k) => a + (b - a) * Math.max(0, Math.min(1, k))
   const between = (lo, hi, k) => (hi > lo ? lerp(lo, hi, k) : (lo + hi) / 2)
+  // Плавный переход от 0 к 1, пока v идёт от lo до hi.
+  const ease = (lo, hi, v) => {
+    const k = Math.max(0, Math.min(1, (v - lo) / (hi - lo)))
+    return k * k * (3 - 2 * k)
+  }
 
   // ——— Тело и вода. Длина косатки связывает пиксели с метрами, поэтому время и высота не подобраны на глаз,
   // а следуют из скоростей и сил. ———
@@ -446,7 +451,9 @@
       from: seen.from,
       to: seen.to,
       pose,
-      wag: (t) => 0.1 * Math.sin(2 * Math.PI * BEAT * t), // хвост всё это время работает
+      // Хвост работает под водой. Взмах гаснет, пока конец хвоста выше десятой части длины под водой:
+      // над водой и у самой поверхности хвост идёт за телом. p — поза в эту секунду.
+      wag: (t, p) => 0.1 * Math.sin(2 * Math.PI * BEAT * t) * (1 - ease(-0.2, -0.1, spot(p, SPOTS.tail).h)),
       // Круги — там и тогда, где точки тела пересекают воду: метка, сила круга, сила брызг, высота над водой.
       rings: [
         [m.crownOut, 0.45, 0, 0],
@@ -519,7 +526,7 @@
         angle: p.angle,
         dir: e.dir,
         water: e.water,
-        tail: p.tail + model.wag(t),
+        tail: p.tail + model.wag(t, p),
         head: p.head,
       })
     }
