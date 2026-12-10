@@ -9,8 +9,11 @@
   --limestone: #f7f6f2;
   --chalk: #ffffff;
 
-  --font-display: 'Akt', 'Inter Tight', 'Helvetica Neue', Arial, system-ui, sans-serif;
-  --font-body: 'Onest', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Шрифт как в документации на docs.kosatka.io: системный шрифт устройства, сайт его не загружает. */
+  --font-system: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif,
+    'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --font-display: var(--font-system);
+  --font-body: var(--font-system);
 
   --r-card: 40px;
   --r-pill: 800px;
