@@ -258,6 +258,23 @@ button {
   height: 40px;
 }
 
+/* Знак партнёра рядом с логотипом: логотип платформы и подпись под ним. */
+.partner {
+  display: inline-flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  font: 600 9px/1 var(--font-body);
+  letter-spacing: 0.01em;
+}
+
+.partner img {
+  display: block;
+  width: auto;
+  height: 18px;
+}
+
 .nav {
   display: flex;
   align-items: center;
@@ -987,9 +1004,17 @@ a.social:hover {
   }
 }
 
-@media (max-width: 1060px) {
+/* Знак партнёра занимает место в шапке: значки справа уходят раньше. */
+@media (max-width: 1250px) {
   .site-header__right .icon-link,
   .site-header__right .divider-v {
+    display: none;
+  }
+}
+
+/* Между телефоном и планшетом в строку помещаются только логотип, разделы и кнопка. */
+@media (min-width: 861px) and (max-width: 1015px) {
+  .partner {
     display: none;
   }
 }
@@ -1018,9 +1043,12 @@ a.social:hover {
   }
 
   .nav,
-  .site-header__bar > .divider-v,
   .site-header__right {
     display: none;
+  }
+
+  .partner img {
+    height: 16px;
   }
 
   .menu-toggle {
@@ -1389,6 +1417,14 @@ a.social:hover {
 
   [data-reveal='pop'].is-in {
     animation: pop 0.5s var(--spring) var(--d, 0s) backwards;
+  }
+}
+
+/* Самые узкие телефоны: рядом с логотипом и кнопкой меню знак не помещается. */
+@media (max-width: 355px) {
+  .partner,
+  .site-header__bar > .divider-v {
+    display: none;
   }
 }
 
