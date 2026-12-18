@@ -275,9 +275,11 @@ button {
   height: 18px;
 }
 
+/* Разделы стоят посередине свободного места: между знаком партнёра и правой частью шапки. */
 .nav {
   display: flex;
   align-items: center;
+  margin-left: auto;
 }
 
 .nav a {
@@ -1016,6 +1018,11 @@ a.social:hover {
 @media (min-width: 861px) and (max-width: 1015px) {
   .partner {
     display: none;
+  }
+
+  /* Знака нет: разделы стоят сразу после черты. */
+  .nav {
+    margin-left: 0;
   }
 }
 
